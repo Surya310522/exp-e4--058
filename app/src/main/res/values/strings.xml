@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">exp 4</string>
+    <string name="double_tap">DOUBLETAP</string>
+    <string name="long_press">Long Press</string>
+    <string name="double_tap_msg">Double Tap</string>
+    <string name="right_swipe">Right Swipe</string>
+    <string name="left_swipe">Left Swipe</string>
+    <string name="down_swipe">Down Swipe</string>
+    <string name="up_swipe">Up Swipe</string>
+    <string name="hello_world">Hello World!</string>
+</resources>
